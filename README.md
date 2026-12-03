@@ -100,14 +100,14 @@ For every problem, I maintain:
 | Recursion & Backtracking | 4 | ░░░░░░░░░░ 3% |
 | Linked List | 10 | ░░░░░░░░░░ 9% |
 | Graph | 8 | ░░░░░░░░░░ 7% |
-| Binary Trees | 16 | █░░░░░░░░░ 15% |
+| Binary Trees | 16 | █░░░░░░░░░ 14% |
 | Bst | 9 | ░░░░░░░░░░ 8% |
 | Greedy | 1 | ░░░░░░░░░░ 0% |
 
 
 ### Repository Progress
 
-**106 Problems Uploaded**
+**107 Problems Uploaded**
 
 
 <!-- END_PROGRESS -->
